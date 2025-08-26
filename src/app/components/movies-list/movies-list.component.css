@@ -1,0 +1,22 @@
+:host {
+  display: block;
+
+
+
+  header {
+    display: flex;
+    align-items: center;
+
+    h2 {
+      margin-right: auto;
+    }
+
+    button {
+      height: 30px;
+      margin-left: 4px;
+    }
+  }
+    .search-row{
+      margin-bottom: 12px;
+    }
+}

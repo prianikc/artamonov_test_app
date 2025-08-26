@@ -1,0 +1,19 @@
+<div class="modal-backdrop" (click)="cancel()"></div>
+
+<div class="modal-wrapper">
+  <div class="modal-box">
+    <h2>Добавить новый фильм</h2>
+
+    <form [formGroup]="form" (ngSubmit)="save()">
+      <label>
+        Название:
+        <input formControlName="name" placeholder="Введите название фильма"/>
+      </label>
+
+      <div class="buttons">
+        <button type="submit" [disabled]="!form.valid">Сохранить</button>
+        <button type="button" (click)="cancel()">Отмена</button>
+      </div>
+    </form>
+  </div>
+</div>

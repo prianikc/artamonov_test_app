@@ -1,0 +1,16 @@
+<header>
+  <h2> Список фильмов </h2>
+  <button (click)="setAllMoviesOnline()">Все онлайн</button>
+  <button (click)="addMovie()">Добавить фильм</button>
+</header>
+<div class="search-row">
+  <label for="search">Поиск: </label>
+  <input id="search" type="text" [formControl]="searchControl">
+</div>
+<ng-container *ngFor="let movie of movies$ | async">
+  <app-movie [movie]="movie"></app-movie>
+</ng-container>
+<app-add-movie-modal
+  *ngIf="showAddModal"
+  (close)="onAddMovieClose($event)"
+></app-add-movie-modal>
